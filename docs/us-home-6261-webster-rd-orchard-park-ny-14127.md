@@ -1,0 +1,14 @@
+# 6261 Webster Rd, Orchard Park, NY 14127: Home Value & Facts
+
+> 6261 Webster Rd, Orchard Park, NY 14127 is a 3-bedroom, 1-bath, 1,482 sq ft single-family home built in 1960. Its assessed value is $266,000.
+
+## Key findings
+
+1. 6261 Webster Rd, Orchard Park, NY 14127 is a 3-bedroom, 1-bath, 1,482 sq ft single-family home built in 1960. Its assessed value is $266,000.
+2. How much is 6261 Webster Rd worth? Its assessed value is $266,000. The price it sells for can be different.
+3. When was 6261 Webster Rd built? It was built in 1960.
+4. What ZIP code is 6261 Webster Rd in? ZIP code 14127, in Erie County.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/6261-webster-rd-orchard-park-ny-14127](https://www.aptologia.com/us/home/6261-webster-rd-orchard-park-ny-14127)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
